@@ -1,0 +1,159 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Nunito, Arial, sans-serif;
+  background: #f6f7fb;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Header and Navigation */
+header {
+  background: #150f41;
+  color: #fff;
+  padding: 1em 0;
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+
+nav li {
+  list-style: none;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.3em 0.7em;
+  border-radius: 7px;
+  transition: background 0.25s;
+}
+
+nav a:hover {
+  background: #ff4d71;
+}
+
+main {
+  padding: 2em;
+  max-width: 900px;
+  margin: 60px auto;
+}
+
+section {
+  margin-bottom: 2em;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 1.2em;
+}
+
+/* Forms */
+form {
+  display: grid;
+  gap: 0.8em;
+  max-width: 400px;
+  margin-bottom: 1em;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+button[type="submit"] {
+  background: #ff4d71;
+  color: #fff;
+  border: none;
+  padding: 0.7em 1.5em;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: #d43852;
+}
+
+footer {
+  text-align: center;
+  padding: 1em 0;
+  background: #150f41;
+  color: #fff;
+  margin-top: 2em;
+}
+
+/* Responsive styles */
+@media (max-width: 900px) {
+  main {
+    padding: 1em;
+    margin: 40px 5vw;
+    max-width: 100vw;
+  }
+}
+
+/* Stack navigation vertically, allow sections to fill screen */
+@media (max-width: 600px) {
+  header {
+    font-size: 1em;
+    padding: 0.5em 0;
+  }
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7em;
+  }
+  main {
+    padding: 1em 0.2em;
+    margin: 25px 0;
+  }
+  section {
+    padding: 1em 0.7em;
+  }
+  form {
+    max-width: 95vw;
+  }
+  h1,
+  h2,
+  h3 {
+    font-size: 1.2em;
+  }
+}
+
+/* Make inputs and buttons bigger for touch */
+@media (max-width: 400px) {
+  input,
+  textarea,
+  button[type="submit"] {
+    font-size: 1em;
+    padding: 1em 0.5em;
+  }
+}
+
+/* Ensure images and content scale */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 7px;
+}
